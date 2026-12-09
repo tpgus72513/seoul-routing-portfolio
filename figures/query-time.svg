@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="447" viewBox="0 0 880 447" role="img" aria-labelledby="title" aria-describedby="desc" lang="en" xml:lang="en">
+<title id="title">Median full-query time in Seoul: free flow versus synthetic 08:00</title>
+<desc id="desc">Median wall time in milliseconds for the same 100 full Seoul queries with endpoints over 10 km apart, free flow then synthetic 08:00. Dijkstra: 49.4 and 47.1 ms; A*: 44.9 and 57.5 ms; Bidirectional Dijkstra: 40.8 and 38.1 ms; ALT (k = 16): 10.1 and 103.1 ms. Lower is faster. Bars start at zero. Each query time is the median of three runs, excluding preprocessing. Sources: FIo-g/26-2_Algorithm@dfca65e341ec53f4decb859d0a24129b66e0db3e, results/e2_seoul.csv and results/e3_seoul_timing.csv.</desc>
+<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#93421c"/><path d="M-2 2L2 -2M0 8L8 0M6 10L10 6" stroke="#ffffff" stroke-opacity="0.36" stroke-width="1.5"/></pattern></defs>
+<g aria-hidden="true" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect x="1" y="1" width="878" height="445" rx="12" fill="#ffffff" stroke="#d4dfe5"/>
+<text x="28" y="30" font-size="13" font-weight="700" fill="#425a68" text-anchor="start">SEOUL  /  QUERY TIME</text>
+<text x="28" y="66" font-size="29" font-weight="700" fill="#172c3a" text-anchor="start">ALT loses its lead under synthetic congestion</text>
+<text x="28" y="91" font-size="16" font-weight="400" fill="#425a68" text-anchor="start">Median wall time, in milliseconds. Same 100 endpoint pairs over 10 km apart; lower is better.</text>
+<rect x="209" y="110" width="24" height="13" rx="2" fill="#135673"/>
+<text x="241" y="122" font-size="15" font-weight="500" fill="#172c3a" text-anchor="start">Free flow (upper bar)</text>
+<rect x="439" y="110" width="24" height="13" rx="2" fill="url(#hatch)"/>
+<text x="471" y="122" font-size="15" font-weight="500" fill="#172c3a" text-anchor="start">Synthetic 08:00 (lower bar)</text>
+<line x1="209.00" y1="140" x2="209.00" y2="347" stroke="#91a4b0"/>
+<text x="209.00" y="367" font-size="14" font-weight="400" fill="#425a68" text-anchor="middle">0</text>
+<line x1="306.17" y1="140" x2="306.17" y2="347" stroke="#d7e0e5"/>
+<text x="306.17" y="367" font-size="14" font-weight="400" fill="#425a68" text-anchor="middle">20</text>
+<line x1="403.33" y1="140" x2="403.33" y2="347" stroke="#d7e0e5"/>
+<text x="403.33" y="367" font-size="14" font-weight="400" fill="#425a68" text-anchor="middle">40</text>
+<line x1="500.50" y1="140" x2="500.50" y2="347" stroke="#d7e0e5"/>
+<text x="500.50" y="367" font-size="14" font-weight="400" fill="#425a68" text-anchor="middle">60</text>
+<line x1="597.67" y1="140" x2="597.67" y2="347" stroke="#d7e0e5"/>
+<text x="597.67" y="367" font-size="14" font-weight="400" fill="#425a68" text-anchor="middle">80</text>
+<line x1="694.83" y1="140" x2="694.83" y2="347" stroke="#d7e0e5"/>
+<text x="694.83" y="367" font-size="14" font-weight="400" fill="#425a68" text-anchor="middle">100</text>
+<line x1="792.00" y1="140" x2="792.00" y2="347" stroke="#d7e0e5"/>
+<text x="792.00" y="367" font-size="14" font-weight="400" fill="#425a68" text-anchor="middle">120</text>
+<text x="193" y="170" font-size="16" font-weight="600" fill="#172c3a" text-anchor="end">Dijkstra</text>
+<rect x="209" y="150" width="239.99" height="13" rx="2" fill="#135673"/>
+<text x="456.99" y="162" font-size="15" font-weight="600" fill="#172c3a" text-anchor="start">49.4</text>
+<rect x="209" y="167" width="228.99" height="13" rx="2" fill="url(#hatch)"/>
+<text x="445.99" y="179" font-size="15" font-weight="600" fill="#172c3a" text-anchor="start">47.1</text>
+<text x="193" y="221" font-size="16" font-weight="600" fill="#172c3a" text-anchor="end">A*</text>
+<rect x="209" y="201" width="218.18" height="13" rx="2" fill="#135673"/>
+<text x="435.18" y="213" font-size="15" font-weight="600" fill="#172c3a" text-anchor="start">44.9</text>
+<rect x="209" y="218" width="279.55" height="13" rx="2" fill="url(#hatch)"/>
+<text x="496.55" y="230" font-size="15" font-weight="600" fill="#172c3a" text-anchor="start">57.5</text>
+<text x="193" y="272" font-size="16" font-weight="600" fill="#172c3a" text-anchor="end">Bidirectional Dijkstra</text>
+<rect x="209" y="252" width="198.09" height="13" rx="2" fill="#135673"/>
+<text x="415.09" y="264" font-size="15" font-weight="600" fill="#172c3a" text-anchor="start">40.8</text>
+<rect x="209" y="269" width="185.03" height="13" rx="2" fill="url(#hatch)"/>
+<text x="402.03" y="281" font-size="15" font-weight="600" fill="#172c3a" text-anchor="start">38.1</text>
+<text x="193" y="323" font-size="16" font-weight="600" fill="#172c3a" text-anchor="end">ALT (k = 16)</text>
+<rect x="209" y="303" width="49.13" height="13" rx="2" fill="#135673"/>
+<text x="266.13" y="315" font-size="15" font-weight="600" fill="#172c3a" text-anchor="start">10.1</text>
+<rect x="209" y="320" width="500.79" height="13" rx="2" fill="url(#hatch)"/>
+<text x="717.79" y="332" font-size="15" font-weight="600" fill="#172c3a" text-anchor="start">103.1</text>
+<text x="209" y="392" font-size="16" font-weight="600" fill="#425a68" text-anchor="start">Median full-query time (ms)</text>
+<text x="28" y="426" font-size="15" font-weight="400" fill="#425a68" text-anchor="start">Each query was run three times. Landmark preprocessing is not part of the query time.</text>
+</g>
+</svg>

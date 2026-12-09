@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="469" viewBox="0 0 880 469" role="img" aria-labelledby="title" aria-describedby="desc" lang="en" xml:lang="en">
+<title id="title">Incorrect results out of 300 Seoul queries in the speed-up control</title>
+<desc id="desc">Wrong route results among 300 full Seoul queries per method in the speed-up control: Dijkstra 0; Bidirectional Dijkstra 0; A* 16; ALT (k = 4) 155; ALT (k = 8) 164; ALT (k = 16) 174. The benchmark checks the route cost against Dijkstra and verifies the returned path. The control halves travel time on all motorway and trunk edges, including links, and a seeded sample of 10% of the remaining edges. The old free-flow bounds are reused. For each of the four non-faster scenarios (03:00 unchanged, 08:00, 18:00 and random 30% slowdown), every method had 0 incorrect results out of 300. Source: FIo-g/26-2_Algorithm@dfca65e341ec53f4decb859d0a24129b66e0db3e, results/e3_seoul_accuracy.csv; control definition: src/routing/congestion.py.</desc>
+<g aria-hidden="true" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect x="1" y="1" width="878" height="467" rx="12" fill="#ffffff" stroke="#d4dfe5"/>
+<text x="28" y="30" font-size="13" font-weight="700" fill="#425a68" text-anchor="start">SEOUL  /  CORRECTNESS</text>
+<text x="28" y="66" font-size="28" font-weight="700" fill="#172c3a" text-anchor="start">Reusing an old lower bound can give the wrong cost</text>
+<text x="28" y="91" font-size="16" font-weight="400" fill="#425a68" text-anchor="start">Speed-up control: travel time was halved on every motorway and trunk edge and on 10% of the rest.</text>
+<line x1="209.00" y1="110" x2="209.00" y2="332" stroke="#91a4b0"/>
+<text x="209.00" y="352" font-size="14" font-weight="400" fill="#425a68" text-anchor="middle">0</text>
+<line x1="306.17" y1="110" x2="306.17" y2="332" stroke="#d7e0e5"/>
+<text x="306.17" y="352" font-size="14" font-weight="400" fill="#425a68" text-anchor="middle">50</text>
+<line x1="403.33" y1="110" x2="403.33" y2="332" stroke="#d7e0e5"/>
+<text x="403.33" y="352" font-size="14" font-weight="400" fill="#425a68" text-anchor="middle">100</text>
+<line x1="500.50" y1="110" x2="500.50" y2="332" stroke="#d7e0e5"/>
+<text x="500.50" y="352" font-size="14" font-weight="400" fill="#425a68" text-anchor="middle">150</text>
+<line x1="597.67" y1="110" x2="597.67" y2="332" stroke="#d7e0e5"/>
+<text x="597.67" y="352" font-size="14" font-weight="400" fill="#425a68" text-anchor="middle">200</text>
+<line x1="694.83" y1="110" x2="694.83" y2="332" stroke="#d7e0e5"/>
+<text x="694.83" y="352" font-size="14" font-weight="400" fill="#425a68" text-anchor="middle">250</text>
+<line x1="792.00" y1="110" x2="792.00" y2="332" stroke="#d7e0e5"/>
+<text x="792.00" y="352" font-size="14" font-weight="400" fill="#425a68" text-anchor="middle">300</text>
+<text x="193" y="135" font-size="16" font-weight="600" fill="#172c3a" text-anchor="end">Dijkstra</text>
+<text x="217.00" y="135" font-size="16" font-weight="650" fill="#172c3a" text-anchor="start">0</text>
+<text x="193" y="170.5" font-size="16" font-weight="600" fill="#172c3a" text-anchor="end">Bidirectional Dijkstra</text>
+<text x="217.00" y="170.5" font-size="16" font-weight="650" fill="#172c3a" text-anchor="start">0</text>
+<text x="193" y="206" font-size="16" font-weight="600" fill="#172c3a" text-anchor="end">A*</text>
+<rect x="209" y="192" width="31.09" height="17" rx="2" fill="#86435c"/>
+<text x="248.09" y="206" font-size="16" font-weight="650" fill="#172c3a" text-anchor="start">16</text>
+<text x="193" y="241.5" font-size="16" font-weight="600" fill="#172c3a" text-anchor="end">ALT (k = 4)</text>
+<rect x="209" y="227.5" width="301.22" height="17" rx="2" fill="#86435c"/>
+<text x="518.22" y="241.5" font-size="16" font-weight="650" fill="#172c3a" text-anchor="start">155</text>
+<text x="193" y="277" font-size="16" font-weight="600" fill="#172c3a" text-anchor="end">ALT (k = 8)</text>
+<rect x="209" y="263" width="318.71" height="17" rx="2" fill="#86435c"/>
+<text x="535.71" y="277" font-size="16" font-weight="650" fill="#172c3a" text-anchor="start">164</text>
+<text x="193" y="312.5" font-size="16" font-weight="600" fill="#172c3a" text-anchor="end">ALT (k = 16)</text>
+<rect x="209" y="298.5" width="338.14" height="17" rx="2" fill="#86435c"/>
+<text x="555.14" y="312.5" font-size="16" font-weight="650" fill="#172c3a" text-anchor="start">174</text>
+<text x="209" y="378" font-size="16" font-weight="600" fill="#425a68" text-anchor="start">Incorrect results out of 300 queries</text>
+<rect x="22" y="395" width="836" height="61" rx="6" fill="#edf5f3"/>
+<text x="38" y="420" font-size="16" font-weight="650" fill="#174b46" text-anchor="start">When no edge got faster: 0 wrong out of 300 for every method in each scenario.</text>
+<text x="38" y="442" font-size="15" font-weight="400" fill="#254f4c" text-anchor="start">Checked at synthetic 03:00 (unchanged), 08:00, 18:00, and in the random 30% slowdown.</text>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+scenario,algorithm,n_queries,median_query_ms,median_settled_vertices
+free,dijkstra,100,49.397270996,49572
+free,astar,100,44.907562507,29904
+free,bidir,100,40.773561996,28335
+free,alt16,100,10.111541502,2239.5
+synth08,dijkstra,100,47.134186985,49557
+synth08,astar,100,57.540854003,37963.5
+synth08,bidir,100,38.084916989,29180
+synth08,alt16,100,103.078770495,23521.5
